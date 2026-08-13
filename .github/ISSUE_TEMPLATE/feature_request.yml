@@ -1,0 +1,25 @@
+name: Feature request
+description: 提议新的能力或工程改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: 背景与目标
+      description: 当前问题是什么，希望改善哪项用户或研发体验？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 描述预期行为、输入输出及兼容性要求。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准
+      description: 列出可验证的完成条件。
+
