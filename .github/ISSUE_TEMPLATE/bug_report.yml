@@ -1,0 +1,33 @@
+name: Bug report
+description: 报告可复现的问题或异常行为
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请说明实际行为、期望行为及影响范围。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 启动服务
+        2. 输入……
+        3. 观察到……
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行环境
+      description: JDK、MySQL、操作系统、模型名称及相关配置（请移除密钥）。
+  - type: textarea
+    id: trace
+    attributes:
+      label: Trace 或日志
+      description: 如有 traceId 或日志，请脱敏后粘贴。
+
